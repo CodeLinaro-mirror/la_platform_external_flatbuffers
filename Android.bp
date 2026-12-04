@@ -57,7 +57,6 @@ cc_library_headers {
     sdk_version: "current",
     min_sdk_version: "apex_inherit",
     apex_available: [
-        "com.android.adservices",
         "com.android.extservices",
         "com.android.neuralnetworks",
         "com.android.ondevicepersonalization",
